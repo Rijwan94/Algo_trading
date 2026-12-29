@@ -2,6 +2,10 @@
 
 This project builds a full pipeline to trade high-volatility pairs (Forex, Gold, Silver) using Machine Learning based on Technical Analysis, Multi-Timeframe Alignment, Correlated Assets (DXY, VIX, US10Y, SP500, US30, USTEC), and Fundamental News Impact.
 
+## Known Limits & Assumptions
+
+Backtests assume transaction costs/slippage and walk-forward splits; performance is regime-sensitive. For research & portfolio demonstration only — not financial advice.
+
 ## Setup
 
 1. Install requirements:
